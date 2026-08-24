@@ -1117,3 +1117,6 @@ MIT License
 Copyright © 2026 Max Mukhtarov
 
 See the `LICENSE` file for the full license text.
+
+Inspired By
+https://roadmap.sh/projects/server-stats
