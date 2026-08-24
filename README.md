@@ -31,22 +31,22 @@ The project is designed to be simple, portable, dependency-light, and easy to un
 
 ---
 
-## 🚀 Quick Start
+# 🚀 Quick Start
 
-### Clone the repository
+## Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/server-stats.git
+git clone https://github.com/MaxMukhtarov/server-stats.git
 cd server-stats
 ```
 
-### Make the script executable
+## Make the script executable
 
 ```bash
 chmod +x server-stats.sh
 ```
 
-### Run the script
+## Run the script
 
 ```bash
 ./server-stats.sh
@@ -56,9 +56,9 @@ Running the script without arguments displays all available statistics.
 
 ---
 
-## 📋 What Does It Monitor?
+# 📋 What Does It Monitor?
 
-### 🧠 CPU
+## 🧠 CPU
 
 The script calculates current CPU utilization using:
 
@@ -81,7 +81,7 @@ Cores                : 8
 Load Average         : 0.32 0.28 0.25
 ```
 
-Default CPU thresholds:
+### CPU thresholds
 
 ```text
 < 80%       OK
@@ -91,7 +91,7 @@ Default CPU thresholds:
 
 ---
 
-### 💾 Memory
+## 💾 Memory
 
 Memory statistics are collected from:
 
@@ -125,7 +125,7 @@ The script uses `MemAvailable` to determine available memory instead of simply u
 
 ---
 
-### 💿 Disk
+## 💿 Disk
 
 Disk usage is collected using:
 
@@ -157,7 +157,7 @@ Filesystem                           Used       Free      Total    Usage
 
 ---
 
-### ⚙️ Processes
+## ⚙️ Processes
 
 Process information is collected using:
 
@@ -188,7 +188,7 @@ PID     USER      COMMAND       %CPU    %MEM
 
 ---
 
-### 🐧 System Information
+## 🐧 System Information
 
 The system section provides:
 
@@ -216,7 +216,7 @@ Load Average         : 0.32 0.28 0.25
 
 ---
 
-### 👤 Logged-in Users
+## 👤 Logged-in Users
 
 The script uses:
 
@@ -245,7 +245,7 @@ admin        pts/1    2026-08-24 15:17
 
 ---
 
-### 🔐 Security
+## 🔐 Security
 
 The security section attempts to identify failed authentication attempts.
 
@@ -277,7 +277,7 @@ Failed login attempts       : 7
 
 ---
 
-### ⚙️ Failed Services
+## ⚙️ Failed Services
 
 On systemd-based systems, the script checks:
 
@@ -1062,7 +1062,7 @@ The project will gradually evolve into a more complete Linux server health-check
 
 Contributions are welcome.
 
-## Development workflow
+## Development Workflow
 
 1. Fork the repository.
 2. Create a feature branch.
@@ -1102,9 +1102,11 @@ If you find a bug, have a feature request, or want to discuss the project:
 - Submit a pull request
 - Contact me through my GitHub profile
 
-**GitHub:**
-
+**GitHub:**  
 https://github.com/MaxMukhtarov
+
+**Telegram:**  
+https://t.me/Legion010
 
 ---
 
@@ -1112,6 +1114,6 @@ https://github.com/MaxMukhtarov
 
 MIT License
 
-Copyright © 2026 Max_Mukhtorov
+Copyright © 2026 Max Mukhtarov
 
 See the `LICENSE` file for the full license text.
